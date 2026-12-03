@@ -1,5 +1,10 @@
 # GPU Profit & Compute Center
 
+> [!NOTE]
+> **이 저장소는 [PC Control Center](https://github.com/Heo1113/pc-control-center)로 통합되었습니다.**
+> 이후 개발은 PC Control Center에서 진행하며, 이 저장소는 보관(Archive) 상태로 기존 브랜치·커밋을 그대로 보존합니다.
+> 통합에 쓰인 원본: `main` 브랜치의 커밋 `5af1902` (PC Control Center의 [`modules/gpu-profit-center`](https://github.com/Heo1113/pc-control-center/tree/main/modules/gpu-profit-center), 출처 기록은 [`modules/IMPORTS.json`](https://github.com/Heo1113/pc-control-center/blob/main/modules/IMPORTS.json)의 `B` 항목).
+
 GPU 작업(암호화폐 GPU 채굴, AI 추론·연산 서비스, GPU 컴퓨팅, 기타 사용자 정의 작업)의 **실제 전력 사용량, 운영비, 수익, 손익분기점, 경제적 효율**을 기록하고 분석하는 Windows 데스크톱 프로그램입니다.
 특정 코인·풀·서비스에 묶이지 않습니다. 작업을 실행하거나 하드웨어 설정을 바꾸지 않는 **분석 도구**입니다.
 
